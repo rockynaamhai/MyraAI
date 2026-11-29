@@ -17,7 +17,7 @@ import kotlinx.coroutines.withContext
 class MainActivity : AppCompatActivity() {
 
     // 🔑 YAHAN APNI GEMINI API KEY DAALO
-    private val API_KEY = "AQ.Ab8RN6K7GqZpDQbAoBEBr6_weJSVPKR3smWAnVrNtaXURwZGOA"
+    private val API_KEY = "YOUR_GEMINI_API_KEY_HERE"
 
     private lateinit var voice: MyraVoice
     private lateinit var brain: MyraBrain
